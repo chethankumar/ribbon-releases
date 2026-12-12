@@ -3,6 +3,21 @@
     <channel>
         <title>Ribbon</title>
         <item>
+            <title>4.3</title>
+            <pubDate>Sat, 12 Dec 2026 13:07:24 +0530</pubDate>
+            <sparkle:version>4.3</sparkle:version>
+            <sparkle:shortVersionString>4.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon-4.3.zip" length="4912493" type="application/octet-stream" sparkle:edSignature="yuf1QE+pd0ETr5SSWVA6Y18dPelXVeQqXdMIsLSka5zfePZER7IRpXqFZboT87FmsAwh9q9AerctOVSR2+4uCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.3-4.2.delta" sparkle:deltaFrom="4.2" length="1075026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="q4GP5eac2HZZPOUfKASdDKhmWU2GOYC8AYIjxm04qXjC0ZSTS+BC8jpTVYsT07qBkGb84al45JiCjGn27sfwBQ=="/>
+                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.3-4.1.delta" sparkle:deltaFrom="4.1" length="1144918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="+VZLk7TWRTIyNvVXfx9f3pRt/YwgIdTSiQ5foGncVnawbqCmRFkvjAYJu8hfspBHJghK8LHJKXmWLZviKPGnBw=="/>
+                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.3-4.0.delta" sparkle:deltaFrom="4.0" length="1175974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="xlP0mCyTp6Q4rjZsELZaj30/0Wr/IjTWyCiLHmp4RNNKj0UvfmynDTTNH1FWofy1oAChKIFkqxpwy1p9HQ0dDQ=="/>
+                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.3-3.9.delta" sparkle:deltaFrom="3.9" length="1172822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="s4uwwCO+UrCZo1NpodLB+IdFpWO4ROrwpxKJdWJvQhEE+SzoDvV7m2RAcvjXNMQjo/7GTUF/bu9oKFloxnVjDQ=="/>
+                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.3-3.8.delta" sparkle:deltaFrom="3.8" length="1175978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="npqClqljkUSRCzxVuGZ4lfBCV0qnYaKNmuCZCExEh9bvYxn3WDr61B/5DcIB1lc5ORCWU6FFRiX8nXHesin7DA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>4.2</title>
             <pubDate>Sat, 28 Nov 2026 18:57:40 +0530</pubDate>
             <sparkle:version>4.2</sparkle:version>
@@ -30,21 +45,6 @@
                 <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.1-3.8.delta" sparkle:deltaFrom="3.8" length="543270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="dLBBnsnKw8g0hyRaurrBM95774/ZfYzhaOeLIfTc5IJBR5jx2KF+N30VbrnMPsg0C/cmCUZD3iHZHwnxDumxDQ=="/>
                 <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.1-3.7.delta" sparkle:deltaFrom="3.7" length="573726" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="2vcQn6zDJZiHeXXfe+8uUnK1THefAKvusTtvCaIlISan5VDwnsxw9GY/OJsoYQAPcoLFvSQpJlqRqY55gO6FBg=="/>
                 <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.1-3.6.delta" sparkle:deltaFrom="3.6" length="661802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="7Od9bycFYDWMAcpVYbWqWQBs3iAQFT5wt71I/+sQj3xof4tJQc1hea8RrwkB6f4Niiyf6Sz99vUOLExPK23nDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>4.0</title>
-            <pubDate>Fri, 13 Nov 2026 10:22:26 +0530</pubDate>
-            <sparkle:version>4.0</sparkle:version>
-            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon-4.0.zip" length="4586038" type="application/octet-stream" sparkle:edSignature="A+20BTKHkeKa/C5yED/GXXIoUagtD4yHRsxpripE0bun9jRBcOLAWViTulOmX+c6L4x2Zrw4pH9D7s0TQtfLBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.0-3.9.delta" sparkle:deltaFrom="3.9" length="248210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="LnXKSbZhHxldwY9bHP0jReEp5lHyyyDEZFH3A61jAYPyEtxkSDtemFwcGUU0dlCs2nGEqhlXIEJyD6e3ZpCsDg=="/>
-                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.0-3.8.delta" sparkle:deltaFrom="3.8" length="376394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="2cEFoDPciRg4gNTalH1fijDAqBg2HmNNB9H5iaeByYdi05orx6TDWfkXeh6HNjStXA9rFvpViRaEz0HYXEk7Aw=="/>
-                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.0-3.7.delta" sparkle:deltaFrom="3.7" length="427510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="Zp/OK0i9W2smMM1TDx2QbRxYhT+zPzgBj8z+YXnm4r9E90vNIXgxqsLjL1XGSeEhxo3Aoh6oYlEVZDj1CURqBg=="/>
-                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.0-3.6.delta" sparkle:deltaFrom="3.6" length="566546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="hwruv2hODsumNHnDykE1QsmD621U0ItywurKO6Oc6SULlHDse9jK1fjguc6M8IiPvmFAxgLGu5XoiQ6/zh9PAQ=="/>
-                <enclosure url="https://chethankumar.github.io/ribbon-releases/Ribbon4.0-3.5.delta" sparkle:deltaFrom="3.5" length="663258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862416" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,en" sparkle:edSignature="JnoJ4ZQgCPqF+C9EzniTxQ5Xmq6EoQDsiZWw25ZSfv//coxR6K4r77oGBc/dLqaS0EBd3BAuxQqGdjPV0W48Cw=="/>
             </sparkle:deltas>
         </item>
     </channel>
